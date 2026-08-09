@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 1180" font-family="'Space Grotesk','Segoe UI',sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#8B8F96"/>
+    </marker>
+  </defs>
+  <rect width="720" height="1180" fill="#F7F6F2"/>
+
+  <!-- Suspicious content -->
+  <rect x="210" y="24" width="300" height="46" rx="8" fill="#FFFFFF" stroke="#DAD8D0"/>
+  <text x="360" y="52" text-anchor="middle" font-size="14" font-weight="700" fill="#161A1F">SUSPICIOUS CONTENT</text>
+  <line x1="360" y1="70" x2="360" y2="108" stroke="#8B8F96" stroke-width="1.5" marker-end="url(#arrow)"/>
+
+  <!-- Investigate -->
+  <rect x="210" y="108" width="300" height="46" rx="8" fill="#E4F1EA" stroke="#2F7D5C"/>
+  <text x="360" y="136" text-anchor="middle" font-size="14" font-weight="700" fill="#2F7D5C">🔍 INVESTIGATE</text>
+  <line x1="360" y1="154" x2="360" y2="192" stroke="#8B8F96" stroke-width="1.5" marker-end="url(#arrow)"/>
+
+  <!-- Multi-agent box -->
+  <rect x="110" y="192" width="500" height="180" rx="10" fill="#FFFFFF" stroke="#B9B6AA"/>
+  <text x="360" y="220" text-anchor="middle" font-size="12" font-weight="700" letter-spacing="1" fill="#8B8F96">MULTI-AGENT ANALYSIS (RUN CONCURRENTLY)</text>
+  <g font-size="13" fill="#161A1F">
+    <rect x="130" y="236" width="220" height="38" rx="6" fill="#F3F0FF"/>
+    <text x="240" y="260" text-anchor="middle">Scam Agent</text>
+    <rect x="370" y="236" width="220" height="38" rx="6" fill="#F3F0FF"/>
+    <text x="480" y="260" text-anchor="middle">Psychology Agent</text>
+    <rect x="130" y="284" width="220" height="38" rx="6" fill="#F3F0FF"/>
+    <text x="240" y="308" text-anchor="middle">Fact-Check Agent</text>
+    <rect x="370" y="284" width="220" height="38" rx="6" fill="#F3F0FF"/>
+    <text x="480" y="308" text-anchor="middle">URL Agent</text>
+    <rect x="250" y="332" width="220" height="30" rx="6" fill="#EFEEE7"/>
+    <text x="360" y="352" text-anchor="middle" font-size="12">OCR (preprocessing, screenshots only)</text>
+  </g>
+  <line x1="360" y1="372" x2="360" y2="410" stroke="#8B8F96" stroke-width="1.5" marker-end="url(#arrow)"/>
+
+  <!-- Risk fusion -->
+  <rect x="185" y="410" width="350" height="46" rx="8" fill="#F3F0FF" stroke="#6E5AE0"/>
+  <text x="360" y="438" text-anchor="middle" font-size="14" font-weight="700" fill="#5A48C0">🧠 RISK FUSION (deterministic code)</text>
+  <line x1="360" y1="456" x2="360" y2="494" stroke="#8B8F96" stroke-width="1.5" marker-end="url(#arrow)"/>
+
+  <!-- Threat DNA -->
+  <rect x="210" y="494" width="300" height="46" rx="8" fill="#EFEEE7" stroke="#B9B6AA"/>
+  <text x="360" y="522" text-anchor="middle" font-size="14" font-weight="700" fill="#161A1F">🧬 THREAT DNA</text>
+  <text x="360" y="560" text-anchor="middle" font-size="12" font-style="italic" fill="#8B8F96">"Seen this pattern before?" — real difflib match, not fabricated</text>
+  <line x1="360" y1="572" x2="360" y2="606" stroke="#8B8F96" stroke-width="1.5" marker-end="url(#arrow)"/>
+
+  <!-- Decision -->
+  <rect x="185" y="606" width="350" height="46" rx="8" fill="#F8E7E4" stroke="#B23A2E"/>
+  <text x="360" y="634" text-anchor="middle" font-size="14" font-weight="700" fill="#B23A2E">🚨 DECISION (🚫 / ⚠️ / ✅)</text>
+  <line x1="360" y1="652" x2="360" y2="690" stroke="#8B8F96" stroke-width="1.5" marker-end="url(#arrow)"/>
+
+  <!-- Simulation -->
+  <rect x="210" y="690" width="300" height="46" rx="8" fill="#FBEEDA" stroke="#B4740E"/>
+  <text x="360" y="718" text-anchor="middle" font-size="14" font-weight="700" fill="#B4740E">⚠️ ATTACK SIMULATION</text>
+  <text x="360" y="756" text-anchor="middle" font-size="12" font-style="italic" fill="#8B8F96">"What happens if you engage?"</text>
+  <line x1="360" y1="768" x2="360" y2="802" stroke="#8B8F96" stroke-width="1.5" marker-end="url(#arrow)"/>
+
+  <!-- Protection -->
+  <rect x="210" y="802" width="300" height="46" rx="8" fill="#E4F1EA" stroke="#2F7D5C"/>
+  <text x="360" y="830" text-anchor="middle" font-size="14" font-weight="700" fill="#2F7D5C">🛡️ PROTECTION</text>
+  <line x1="360" y1="848" x2="360" y2="886" stroke="#8B8F96" stroke-width="1.5" marker-end="url(#arrow)"/>
+
+  <!-- Guardian Lesson -->
+  <rect x="185" y="886" width="350" height="46" rx="8" fill="#F3F0FF" stroke="#6E5AE0"/>
+  <text x="360" y="914" text-anchor="middle" font-size="14" font-weight="700" fill="#5A48C0">🎓 GUARDIAN LESSON</text>
+
+  <text x="360" y="970" text-anchor="middle" font-size="12" fill="#8B8F96">Investigate → Understand → Predict → Protect → Learn</text>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 520" font-family="'Space Grotesk','Segoe UI',sans-serif">
+  <rect width="640" height="520" fill="#F7F6F2"/>
+  <rect x="20" y="20" width="600" height="480" rx="12" fill="#FFFFFF" stroke="#DAD8D0"/>
+
+  <!-- browser chrome -->
+  <circle cx="42" cy="42" r="5" fill="#DAD8D0"/>
+  <circle cx="58" cy="42" r="5" fill="#DAD8D0"/>
+  <circle cx="74" cy="42" r="5" fill="#DAD8D0"/>
+  <text x="320" y="46" text-anchor="middle" font-size="11" fill="#8B8F96" font-family="monospace">localhost:5173</text>
+  <line x1="20" y1="60" x2="620" y2="60" stroke="#DAD8D0"/>
+
+  <!-- hero card -->
+  <rect x="52" y="86" width="536" height="330" rx="14" fill="#F8E7E4" stroke="#E3B6AE"/>
+  <text x="320" y="118" text-anchor="middle" font-size="11" font-weight="700" letter-spacing="2" fill="#8B8F96">🛡 GUARDIAN INVESTIGATION</text>
+
+  <text x="320" y="164" text-anchor="middle" font-size="34">🚫</text>
+  <text x="320" y="192" text-anchor="middle" font-size="24" font-weight="800" fill="#B23A2E">DO NOT PROCEED</text>
+
+  <text x="320" y="220" text-anchor="middle" font-size="16" font-weight="600" fill="#161A1F">Fake Banking Verification Scam</text>
+  <text x="320" y="242" text-anchor="middle" font-size="12" fill="#565B63" font-family="monospace">94% confidence · 3 agents agree</text>
+  <text x="320" y="258" text-anchor="middle" font-size="10" font-style="italic" fill="#8B8F96">High confidence based on available evidence</text>
+
+  <text x="320" y="288" text-anchor="middle" font-size="13" fill="#161A1F">⚠ Urgency manipulation</text>
+  <text x="320" y="308" text-anchor="middle" font-size="13" fill="#161A1F">⚠ Authority impersonation</text>
+  <text x="320" y="328" text-anchor="middle" font-size="13" fill="#161A1F">⚠ Financial pressure</text>
+
+  <rect x="220" y="352" width="200" height="38" rx="8" fill="#161A1F"/>
+  <text x="320" y="376" text-anchor="middle" font-size="12" font-weight="700" fill="#F7F6F2">WHAT HAPPENS IF I CLICK? ↓</text>
+
+  <!-- threat dna teaser -->
+  <rect x="52" y="432" width="536" height="52" rx="10" fill="#EFEEE7" stroke="#DAD8D0"/>
+  <text x="72" y="454" font-size="12" font-weight="700" fill="#161A1F">🧬 Threat DNA</text>
+  <text x="72" y="472" font-size="11" fill="#565B63" font-family="monospace">ADG-82F91 · 91% textual similarity to a previously seen threat</text>
+
+  <text x="320" y="510" text-anchor="middle" font-size="10" fill="#8B8F96">UI preview — actual output depends on the content scanned</text>
+</svg>
